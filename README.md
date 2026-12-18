@@ -2,10 +2,10 @@
 
 **PetFinder.my · AI Fur Good hackathon entry.** A working, low-cost digital fundraising system for PetFinder.my, shelters and individual rescuers: three small machine-learning models turn everyday pet-lover moments into steady funding for food, rescue and vet care.
 
-- **Live app:** [ADD LIVE URL]
-- **Kaggle Notebook:** [ADD NOTEBOOK URL] · local copy: [`notebooks/pawpulse_kaggle.ipynb`](notebooks/pawpulse_kaggle.ipynb)
+- **Live app:** https://pawpulse-ai-production.up.railway.app
+- **Kaggle Notebook:** https://www.kaggle.com/code/cuppercat/pawpulse-ai-ai-fur-good · local copy: [`notebooks/pawpulse_kaggle.ipynb`](notebooks/pawpulse_kaggle.ipynb)
 - **Writeup (≤ 1,500 words):** [`writeup/WRITEUP.md`](writeup/WRITEUP.md)
-- **Demo video (≤ 3 min):** [ADD YOUTUBE URL] · script: [`writeup/VIDEO_SCRIPT.md`](writeup/VIDEO_SCRIPT.md)
+- **Demo video (≤ 3 min):** https://youtu.be/heycQaXLGkE · script: [`writeup/VIDEO_SCRIPT.md`](writeup/VIDEO_SCRIPT.md)
 
 | | |
 |---|---|
