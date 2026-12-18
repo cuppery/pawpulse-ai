@@ -1,0 +1,20 @@
+# Web app + inference: everything the deployed service needs
+fastapi>=0.115
+uvicorn>=0.30
+pydantic>=2.7
+python-multipart>=0.0.9
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+joblib>=1.3
+pillow>=10.0
+
+# Training pipeline and charts (python -m ml.train_models)
+matplotlib>=3.8
+
+# Tests and the companion notebook
+httpx>=0.27
+pytest>=8.0
+nbformat>=5.9
+nbclient>=0.9
+ipykernel>=6.29

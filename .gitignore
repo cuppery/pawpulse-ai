@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime state: SQLite database + uploaded photos are created at first boot
+data/*.db
+data/*.db-*
+data/pawpulse.db*
+data/uploads/
+
+# Local screenshot scratch space
+shots/
+
+# WorkBuddy / editor state
+.workbuddy/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
